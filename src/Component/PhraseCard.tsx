@@ -1,12 +1,20 @@
+type PhraseCardProps = {
+  spanishPhrase: string;
+  nahuatlPhrase: string;
+  audioSrc: string;
+  isPlaying?: boolean;
+  onPlayRequest?: (audioSrc: string, phrase: string) => void;
+};
+
 export default function PhraseCard({
     spanishPhrase,
     nahuatlPhrase,
     audioSrc,
     isPlaying,
     onPlayRequest,
-  }) {
+  }: PhraseCardProps) {
     const handlePlayAudio = () => {
-      onPlayRequest(audioSrc, nahuatlPhrase);
+      onPlayRequest?.(audioSrc, nahuatlPhrase);
     };
   
     return (

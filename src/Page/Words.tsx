@@ -1,10 +1,25 @@
-import React, { useState, useEffect, useRef } from "react";
-import Card from "../Component/Card";
+import  { useState, useEffect } from "react";
+import Card from "../component/Card";
+
+type Item = {
+  imageSrc: string;
+  altText: string;
+  spanishName: string;
+  nahautlName: string;
+  audioSrc: string;
+};
+
+type Category = {
+  id: string;
+  nameSpanish: string;
+  nameNahautl: string;
+  items: Item[];
+};
 
 export default function Words() {
-  const [categoriesData, setCategoriesData] = useState([]);
-  const [currentPlayingAudioId, setCurrentPlayingAudioId] = useState(null);
-  const audioRef = useRef(null);
+  const [categoriesData, setCategoriesData] = useState<Category[]>([]);
+  //const [currentPlayingAudioId, setCurrentPlayingAudioId] = useState(null);
+  //const audioRef = useRef(null);
 
   useEffect(() => {
     fetch("/data.json")
@@ -54,7 +69,7 @@ export default function Words() {
                     <Card
                         key={item.nahautlName}
                         {...item}
-                        isPlaying={currentPlayingAudioId === item.nahautlName}
+                        //isPlaying={currentPlayingAudioId === item.nahautlName}
                     />
                     ))}
                 </div>

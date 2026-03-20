@@ -1,9 +1,9 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import MainLayout from "./Layout/MainLayout";
-import Home from "./Page/Home";
-import About from "./Page/About";
-import Words from "./Page/Words";
-import Phrases from "./Page/Phrases";
+import MainLayout from "./layout/MainLayout";
+import Home from "./page/Home";
+import About from "./page/About";
+import Words from "./page/Words";
+import Phrases from "./page/Phrases";
 
 
 export default function App() {

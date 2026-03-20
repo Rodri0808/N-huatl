@@ -1,9 +1,22 @@
-import React, { useState, useEffect, useRef } from "react";
-import PhraseCard from "../Component/PhraseCard";
+import  { useState, useEffect, useRef } from "react";
+import PhraseCard from "../component/PhraseCard";
+
+type PhraseItem = {
+  spanishPhrase: string;
+  nahuatlPhrase: string;
+  audioSrc: string;
+};
+
+type PhraseCategory = {
+  id: string;
+  nameSpanish: string;
+  nameNahautl: string;
+  items: PhraseItem[];
+};
 
 export default function Phrases() {
-  const [phraseCategoriesData, setPhraseCategoriesData] = useState([]);
-  const [currentPlayingAudioId, setCurrentPlayingAudioId] = useState(null);
+  const [phraseCategoriesData, setPhraseCategoriesData] = useState<PhraseCategory[]>([]);
+  //const [currentPlayingAudioId, setCurrentPlayingAudioId] = useState(null);
   const audioRef = useRef(null);
 
   useEffect(() => {
@@ -14,13 +27,13 @@ export default function Phrases() {
 
     return () => {
       if (audioRef.current) {
-        audioRef.current.pause();
+        //audioRef.current.pause();
         audioRef.current = null;
       }
     };
   }, []);
 
-  const handlePlayAudioGlobally = (audioSrc, phraseIdentifier) => {
+  /*const handlePlayAudioGlobally = (audioSrc, phraseIdentifier) => {
     if (audioRef.current) {
       audioRef.current.pause();
       audioRef.current.currentTime = 0;
@@ -46,7 +59,7 @@ export default function Phrases() {
       setCurrentPlayingAudioId(null);
       audioRef.current = null;
     });
-  };
+  };*/
 
   return (
     <div className="relative isolate px-6 lg:px-8 min-h-screen bg-gradient-to-b from-cyan-50 via-white to-gray-100">
@@ -93,10 +106,8 @@ export default function Phrases() {
                 <PhraseCard
                   key={item.nahuatlPhrase}
                   {...item}
-                  isPlaying={
-                    currentPlayingAudioId === item.nahuatlPhrase
-                  }
-                  onPlayRequest={handlePlayAudioGlobally}
+                  //isPlaying={currentPlayingAudioId === item.nahuatlPhrase}
+                  //onPlayRequest={handlePlayAudioGlobally}
                 />
               ))}
             </div>

@@ -1,15 +1,25 @@
+type CardProps = {
+  imageSrc: string;
+  altText: string;
+  spanishName: string;
+  nahautlName: string;
+  buttonColorClass?: string;
+  audioSrc: string;
+  isPlaying?: boolean;
+  onPlayRequest?: (audioSrc: string, phrase: string) => void;
+};
+
 export default function Card({
     imageSrc,
     altText,
     spanishName,
     nahautlName,
-    buttonColorClass,
     audioSrc,
     isPlaying,
     onPlayRequest,
-  }) {
+  }: CardProps) {
     const handlePlayAudio = () => {
-      onPlayRequest(audioSrc, nahautlName);
+      onPlayRequest?.(audioSrc, nahautlName);
     };
   
     return (
@@ -26,8 +36,9 @@ export default function Card({
             isPlaying ? "border-violet-500 animate-pulse" : "border-gray-200"
           }`}
           onError={(e) => {
-            e.target.onerror = null;
-            e.target.src = `https://placehold.co/120x120/cccccc/000000?text=Error`;
+            const img = e.currentTarget;
+            img.onerror = null;
+            img.src = "https://placehold.co/120x120/cccccc/000000?text=Error";
           }}
         />
   
