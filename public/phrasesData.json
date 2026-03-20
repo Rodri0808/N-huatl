@@ -1,0 +1,71 @@
+{
+    "phraseCategories": [
+      {
+        "id": "saludos",
+        "nameSpanish": "Saludos",
+        "nameNahautl": "Tlalnamikiliztli",
+        "headingColorClass": "text-primary",
+        "items": [
+          {
+            "spanishPhrase": "Hola / ¿Cómo estás?",
+            "nahuatlPhrase": "¿Kenihki tiitztok?",
+            "audioSrc": "/audio/animales/gato.mp3"
+          },
+          {
+            "spanishPhrase": "Estoy bien, gracias.",
+            "nahuatlPhrase": "Nigkualli niitztok, Tlazohkamati.",
+            "audioSrc": "/audio/frases/estoy-bien-gracias.mp3"
+          },
+          {
+            "spanishPhrase": "Buenos días",
+            "nahuatlPhrase": "Kuali tlanes",
+            "audioSrc": "/audio/frases/buenos-dias.mp3"
+          },
+          {
+            "spanishPhrase": "Buenas tardes",
+            "nahuatlPhrase": "Kuali tiotlak",
+            "audioSrc": "/audio/frases/buenas-tardes.mp3"
+          },
+          {
+            "spanishPhrase": "Buenas noches",
+            "nahuatlPhrase": "Kuali yowalli",
+            "audioSrc": "/audio/frases/buenas-noches.mp3"
+          }
+        ]
+      },
+      {
+        "id": "frases-diarias",
+        "nameSpanish": "Frases Diarias",
+        "nameNahautl": "Tonalpohuali Tlahtolli",
+        "headingColorClass": "text-success",
+        "items": [
+          {
+            "spanishPhrase": "¿Cuál es tu nombre?",
+            "nahuatlPhrase": "¿Kenihki motoka?",
+            "audioSrc": "/audio/frases/cual-es-tu-nombre.mp3"
+          },
+          {
+            "spanishPhrase": "Mi nombre es [nombre]",
+            "nahuatlPhrase": "Notoka [nombre]",
+            "audioSrc": "/audio/frases/mi-nombre-es.mp3"
+          },
+          {
+            "spanishPhrase": "Por favor",
+            "nahuatlPhrase": "Nimitztlatlauhtia",
+            "audioSrc": "/audio/frases/por-favor.mp3"
+          },
+          {
+            "spanishPhrase": "Disculpa / Perdón",
+            "nahuatlPhrase": "Nimitzteka",
+            "audioSrc": "/audio/frases/disculpa.mp3"
+          },
+          {
+            "spanishPhrase": "Hasta mañana",
+            "nahuatlPhrase": "Hasta mostla",
+            "audioSrc": "/audio/frases/hasta-manana.mp3"
+          }
+        ]
+      }
+    ]
+  }
+  

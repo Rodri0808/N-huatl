@@ -1,0 +1,539 @@
+{
+    "categories": [
+      {
+        "id": "personas",
+        "nameSpanish": "Personas",
+        "nameNahautl": "Tlacameh",
+        "headingColorClass": "text-custom-purple",
+        "buttonColorClass": "btn-custom-purple",
+        "items": [
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245189/hombre_pq8y4n.png",
+            "altText": "Hombre",
+            "spanishName": "Hombre",
+            "nahautlName": "Tlacatl",
+            "audioSrc": "/audio/personas/hombre.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245189/mujer_oaxpfp.png",
+            "altText": "Mujer",
+            "spanishName": "Mujer",
+            "nahautlName": "Cihuatl",
+            "audioSrc": "/audio/personas/mujer.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245188/ni%C3%B1o_fdopjb.png",
+            "altText": "Niño",
+            "spanishName": "Niño",
+            "nahautlName": "Piltzintli",
+            "audioSrc": "/audio/personas/nino.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245186/ni%C3%B1a_tnow7v.png",
+            "altText": "Niña",
+            "spanishName": "Niña",
+            "nahautlName": "Cihuatontli",
+            "audioSrc": "/audio/personas/nina.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752249954/abuelo_qirtbz.webp",
+            "altText": "Abuelo",
+            "spanishName": "Abuelo",
+            "nahautlName": "Colotl",
+            "audioSrc": "/audio/personas/abuelo.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752249952/abuela_rfiaum.jpg",
+            "altText": "Abuela",
+            "spanishName": "Abuela",
+            "nahautlName": "Colotlcihuatl",
+            "audioSrc": "/audio/personas/abuela.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752249951/papa_bc9x0f.jpg",
+            "altText": "Padre",
+            "spanishName": "Padre",
+            "nahautlName": "Tātā",
+            "audioSrc": "/audio/personas/padre.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752249950/mama_hhhwud.jpg",
+            "altText": "Madre",
+            "spanishName": "Madre",
+            "nahautlName": "Nānā",
+            "audioSrc": "/audio/personas/madre.mp3"
+          }
+        ]
+      },
+      {
+        "id": "animales",
+        "nameSpanish": "Animales",
+        "nameNahautl": "Yolcameh",
+        "headingColorClass": "text-custom-teal",
+        "buttonColorClass": "btn-custom-teal",
+        "items": [
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245186/perro_ge9l08.png",
+            "altText": "Perro",
+            "spanishName": "Perro",
+            "nahautlName": "Chichi",
+            "audioSrc": "/audio/animales/perro.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245190/gato_tmus64.png",
+            "altText": "Gato",
+            "spanishName": "Gato",
+            "nahautlName": "Miztli",
+            "audioSrc": "https://res.cloudinary.com/dfeitzaxd/video/upload/v1752683282/gato_nvo7gd.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245185/pajaro_w8svki.png",
+            "altText": "Pájaro",
+            "spanishName": "Pájaro",
+            "nahautlName": "Tototl",
+            "audioSrc": "https://res.cloudinary.com/dfeitzaxd/video/upload/v1752683283/pajaro_cd64lr.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245191/serpiente_rrkpfv.png",
+            "altText": "Serpiente",
+            "spanishName": "Serpiente",
+            "nahautlName": "Coatl",
+            "audioSrc": "https://res.cloudinary.com/dfeitzaxd/video/upload/v1752683343/serpiente_gtc8xu.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752247683/conejo_ihfjhf.jpg",
+            "altText": "Conejo",
+            "spanishName": "Conejo",
+            "nahautlName": "Tochtli",
+            "audioSrc": "https://res.cloudinary.com/dfeitzaxd/video/upload/v1752683343/serpiente_gtc8xu.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752247682/jaguar_xoxcxj.jpg",
+            "altText": "Jaguar",
+            "spanishName": "Jaguar",
+            "nahautlName": "Ocelotl",
+            "audioSrc": "/audio/animales/jaguar.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752247680/venado_npcx5w.jpg",
+            "altText": "Venado",
+            "spanishName": "Venado",
+            "nahautlName": "Mazatl",
+            "audioSrc": "/audio/animales/venado.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752247680/mono_z3ovun.jpg",
+            "altText": "Mono",
+            "spanishName": "Mono",
+            "nahautlName": "Ozomahtli",
+            "audioSrc": "/audio/animales/mono.mp3"
+          }
+        ]
+      },
+      {
+        "id": "plantas",
+        "nameSpanish": "Plantas",
+        "nameNahautl": "Xihuitl",
+        "headingColorClass": "text-custom-orange",
+        "buttonColorClass": "btn-custom-orange",
+        "items": [
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245188/flor_xspc7t.png",
+            "altText": "Flor",
+            "spanishName": "Flor",
+            "nahautlName": "Xochitl",
+            "audioSrc": "/audio/plantas/flor.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245244/arbol_via8jm.png",
+            "altText": "Árbol",
+            "spanishName": "Árbol",
+            "nahautlName": "Cuahuitl",
+            "audioSrc": "/audio/plantas/arbol.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245183/maiz_baxlw2.png",
+            "altText": "Maíz",
+            "spanishName": "Maíz",
+            "nahautlName": "Cintli",
+            "audioSrc": "/audio/plantas/maiz.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752249407/chile_caq91l.png",
+            "altText": "Chile",
+            "spanishName": "Chile",
+            "nahautlName": "Chilli",
+            "audioSrc": "/audio/plantas/chile.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752248328/nopal_toart9.png",
+            "altText": "Nopal",
+            "spanishName": "Nopal",
+            "nahautlName": "Nōpalli",
+            "audioSrc": "/audio/plantas/nopal.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752248327/frijol_ui2qji.png",
+            "altText": "Frijol",
+            "spanishName": "Frijol",
+            "nahautlName": "Etl",
+            "audioSrc": "/audio/plantas/frijol.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752248327/calabaza_jhgjtj.png",
+            "altText": "Calabaza",
+            "spanishName": "Calabaza",
+            "nahautlName": "Ayōtli",
+            "audioSrc": "/audio/plantas/calabaza.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752248331/hierbabuena_ogaexz.png",
+            "altText": "Hierbabuena",
+            "spanishName": "Hierbabuena",
+            "nahautlName": "Tlāzolpōchōtl",
+            "audioSrc": "/audio/plantas/hierbabuena.mp3"
+          }
+        ]
+      },
+      {
+        "id": "objetos",
+        "nameSpanish": "Objetos",
+        "nameNahautl": "Tlamantli",
+        "headingColorClass": "text-custom-red",
+        "buttonColorClass": "btn-custom-red",
+        "items": [
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245472/casa_arc3tf.png",
+            "altText": "Casa",
+            "spanishName": "Casa",
+            "nahautlName": "Calli",
+            "audioSrc": "/audio/objetos/casa.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245474/libro_roaqy5.png",
+            "altText": "Libro",
+            "spanishName": "Libro",
+            "nahautlName": "Amoxtli",
+            "audioSrc": "/audio/objetos/libro.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245470/agua_qhyrkg.png",
+            "altText": "Agua",
+            "spanishName": "Agua",
+            "nahautlName": "Atl",
+            "audioSrc": "/audio/objetos/agua.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752245472/piedra_cxphq8.png",
+            "altText": "Piedra",
+            "spanishName": "Piedra",
+            "nahautlName": "Tetl",
+            "audioSrc": "/audio/objetos/piedra.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752249404/sol_spas9c.jpg",
+            "altText": "Sol",
+            "spanishName": "Sol",
+            "nahautlName": "Tonatiuh",
+            "audioSrc": "/audio/objetos/sol.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752249406/luna_yqqeiu.jpg",
+            "altText": "Luna",
+            "spanishName": "Luna",
+            "nahautlName": "Metztli",
+            "audioSrc": "/audio/objetos/luna.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752249403/fuego_jkdixn.jpg",
+            "altText": "Fuego",
+            "spanishName": "Fuego",
+            "nahautlName": "Tletl",
+            "audioSrc": "/audio/objetos/fuego.mp3"
+          },
+          {
+            "imageSrc": "https://res.cloudinary.com/dfeitzaxd/image/upload/v1752249404/cielo_pzr28i.webp",
+            "altText": "Cielo",
+            "spanishName": "Cielo",
+            "nahautlName": "Ilhuicatl",
+            "audioSrc": "/audio/objetos/cielo.mp3"
+          }
+        ]
+      },
+      {
+        "id": "colores",
+        "nameSpanish": "Colores",
+        "nameNahautl": "Tlapalli",
+        "headingColorClass": "text-custom-yellow",
+        "buttonColorClass": "btn-custom-yellow",
+        "items": [
+          {
+            "imageSrc": "https://placehold.co/120x120/FF0000/ffffff?text=Rojo",
+            "altText": "Rojo",
+            "spanishName": "Rojo",
+            "nahautlName": "Chichiltic",
+            "audioSrc": "/audio/colores/rojo.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/0000FF/ffffff?text=Azul",
+            "altText": "Azul",
+            "spanishName": "Azul",
+            "nahautlName": "Xoxouhqui",
+            "audioSrc": "/audio/colores/azul.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/008000/ffffff?text=Verde",
+            "altText": "Verde",
+            "spanishName": "Verde",
+            "nahautlName": "Xoxoctic",
+            "audioSrc": "/audio/colores/verde.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/FFFF00/000000?text=Amarillo",
+            "altText": "Amarillo",
+            "spanishName": "Amarillo",
+            "nahautlName": "Cozauhqui",
+            "audioSrc": "/audio/colores/amarillo.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/FFFFFF/000000?text=Blanco",
+            "altText": "Blanco",
+            "spanishName": "Blanco",
+            "nahautlName": "Iztac",
+            "audioSrc": "/audio/colores/blanco.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/000000/ffffff?text=Negro",
+            "altText": "Negro",
+            "spanishName": "Negro",
+            "nahautlName": "Tliltic",
+            "audioSrc": "/audio/colores/negro.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/FFA500/ffffff?text=Naranja",
+            "altText": "Naranja",
+            "spanishName": "Naranja",
+            "nahautlName": "Cozauhxochitl",
+            "audioSrc": "/audio/colores/naranja.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/800080/ffffff?text=Morado",
+            "altText": "Morado",
+            "spanishName": "Morado",
+            "nahautlName": "Camotli",
+            "audioSrc": "/audio/colores/morado.mp3"
+          }
+        ]
+      },
+      {
+        "id": "numeros",
+        "nameSpanish": "Números",
+        "nameNahautl": "Tlapōhualli",
+        "headingColorClass": "text-custom-purple",
+        "buttonColorClass": "btn-custom-purple",
+        "items": [
+          {
+            "imageSrc": "https://placehold.co/120x120/9C27B0/ffffff?text=1",
+            "altText": "Uno",
+            "spanishName": "Uno",
+            "nahautlName": "Ce",
+            "audioSrc": "/audio/numeros/uno.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/009688/ffffff?text=2",
+            "altText": "Dos",
+            "spanishName": "Dos",
+            "nahautlName": "Ōme",
+            "audioSrc": "/audio/numeros/dos.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/F28B47/ffffff?text=3",
+            "altText": "Tres",
+            "spanishName": "Tres",
+            "nahautlName": "Yēi",
+            "audioSrc": "/audio/numeros/tres.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/E91E63/ffffff?text=4",
+            "altText": "Cuatro",
+            "spanishName": "Cuatro",
+            "nahautlName": "Nāhui",
+            "audioSrc": "/audio/numeros/cuatro.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/F7C948/000000?text=5",
+            "altText": "Cinco",
+            "spanishName": "Cinco",
+            "nahautlName": "Mācuīlli",
+            "audioSrc": "/audio/numeros/cinco.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/9C27B0/ffffff?text=6",
+            "altText": "Seis",
+            "spanishName": "Seis",
+            "nahautlName": "Chicuacē",
+            "audioSrc": "/audio/numeros/seis.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/009688/ffffff?text=7",
+            "altText": "Siete",
+            "spanishName": "Siete",
+            "nahautlName": "Chicōme",
+            "audioSrc": "/audio/numeros/siete.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/F28B47/ffffff?text=8",
+            "altText": "Ocho",
+            "spanishName": "Ocho",
+            "nahautlName": "Chicueyi",
+            "audioSrc": "/audio/numeros/ocho.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/E91E63/ffffff?text=9",
+            "altText": "Nueve",
+            "spanishName": "Nueve",
+            "nahautlName": "Chicunāhui",
+            "audioSrc": "/audio/numeros/nueve.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/F7C948/000000?text=10",
+            "altText": "Diez",
+            "spanishName": "Diez",
+            "nahautlName": "Mahtlāctli",
+            "audioSrc": "/audio/numeros/diez.mp3"
+          }
+        ]
+      },
+      {
+        "id": "saludos",
+        "nameSpanish": "Saludos",
+        "nameNahautl": "Pialli",
+        "headingColorClass": "text-custom-teal",
+        "buttonColorClass": "btn-custom-teal",
+        "items": [
+          {
+            "imageSrc": "https://placehold.co/120x120/009688/ffffff?text=Hola",
+            "altText": "Hola",
+            "spanishName": "Hola",
+            "nahautlName": "Pialli",
+            "audioSrc": "/audio/saludos/pialli.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/009688/ffffff?text=Buenos+dias",
+            "altText": "Buenos días",
+            "spanishName": "Buenos días",
+            "nahautlName": "Qualli Tlaneci",
+            "audioSrc": "/audio/saludos/buenos_dias.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/009688/ffffff?text=Buenas+tardes",
+            "altText": "Buenas tardes",
+            "spanishName": "Buenas tardes",
+            "nahautlName": "Qualli Teotlac",
+            "audioSrc": "/audio/saludos/buenas_tardes.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/009688/ffffff?text=Buenas+noches",
+            "altText": "Buenas noches",
+            "spanishName": "Buenas noches",
+            "nahautlName": "Qualli Yohualli",
+            "audioSrc": "/audio/saludos/buenas_noches.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/009688/ffffff?text=Como+estas",
+            "altText": "¿Cómo estás?",
+            "spanishName": "¿Cómo estás?",
+            "nahautlName": "¿Quēn tica?",
+            "audioSrc": "/audio/saludos/como_estas.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/009688/ffffff?text=Estoy+bien",
+            "altText": "Estoy bien",
+            "spanishName": "Estoy bien",
+            "nahautlName": "Cualli nica",
+            "audioSrc": "/audio/saludos/estoy_bien.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/009688/ffffff?text=Adios",
+            "altText": "Adiós",
+            "spanishName": "Adiós",
+            "nahautlName": "Timohuīcaz",
+            "audioSrc": "/audio/saludos/adios.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/009688/ffffff?text=Hasta+luego",
+            "altText": "Hasta luego",
+            "spanishName": "Hasta luego",
+            "nahautlName": "Timoittazqueh",
+            "audioSrc": "/audio/saludos/hasta_luego.mp3"
+          }
+        ]
+      },
+      {
+        "id": "comida",
+        "nameSpanish": "Comida",
+        "nameNahautl": "Tlaqualli",
+        "headingColorClass": "text-custom-orange",
+        "buttonColorClass": "btn-custom-orange",
+        "items": [
+          {
+            "imageSrc": "https://placehold.co/120x120/F28B47/ffffff?text=Tortilla",
+            "altText": "Tortilla",
+            "spanishName": "Tortilla",
+            "nahautlName": "Tlaxcalli",
+            "audioSrc": "/audio/comida/tortilla.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/F28B47/ffffff?text=Tamal",
+            "altText": "Tamal",
+            "spanishName": "Tamal",
+            "nahautlName": "Tamalli",
+            "audioSrc": "/audio/comida/tamal.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/F28B47/ffffff?text=Atole",
+            "altText": "Atole",
+            "spanishName": "Atole",
+            "nahautlName": "Atolli",
+            "audioSrc": "/audio/comida/atole.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/F28B47/ffffff?text=Guacamole",
+            "altText": "Guacamole",
+            "spanishName": "Guacamole",
+            "nahautlName": "Ahuacamolli",
+            "audioSrc": "/audio/comida/guacamole.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/F28B47/ffffff?text=Mole",
+            "altText": "Mole",
+            "spanishName": "Mole",
+            "nahautlName": "Molli",
+            "audioSrc": "/audio/comida/mole.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/F28B47/ffffff?text=Carne",
+            "altText": "Carne",
+            "spanishName": "Carne",
+            "nahautlName": "Nacatl",
+            "audioSrc": "/audio/comida/carne.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/F28B47/ffffff?text=Pescado",
+            "altText": "Pescado",
+            "spanishName": "Pescado",
+            "nahautlName": "Michin",
+            "audioSrc": "/audio/comida/pescado.mp3"
+          },
+          {
+            "imageSrc": "https://placehold.co/120x120/F28B47/ffffff?text=Frutas",
+            "altText": "Frutas",
+            "spanishName": "Frutas",
+            "nahautlName": "Xochicualli",
+            "audioSrc": "/audio/comida/frutas.mp3"
+          }
+        ]
+      }
+    ]
+  }
+  
